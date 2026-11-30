@@ -241,7 +241,7 @@ export default function Home() {
             M<span>.</span>
           </div>
           <div>
-            <div className="brand-name">MONOLITH</div>
+            <div className="brand-name">Mid.co</div>
             <div className="brand-caption">PERSONAL INTERFACE</div>
           </div>
         </div>
