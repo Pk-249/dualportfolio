@@ -1,10 +1,16 @@
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import { Analytics } from "@vercel/analytics/next";
 
-export const metadata = {
-  title: "Dual Portfolio | Developer & Trader",
+export const metadata: Metadata = {
+  title: "MONOLITH | Software Developer & Financial Markets Trader",
   description:
-    "Explore my digital work, development projects and financial markets journey.",
+    "MONOLITH — A dark editorial digital portfolio bridging software engineering, mobile & web products, and disciplined financial markets trading.",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#050608",
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({
@@ -14,10 +20,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>
-        {children}
-        <Analytics />
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
