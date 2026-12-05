@@ -195,6 +195,6 @@ export default function Home() {
           onSelectAccent={handleSelectAccent}
         />
       </main>
-    </Mid.coMotionProvider>
+    </MonolithMotionProvider>
   );
 }
