@@ -163,7 +163,7 @@ export default function Home() {
                 <span className="footer-mark">
                   M<span>.</span>
                 </span>
-                <span>MONOLITH // SOFTWARE &amp; FINANCIAL MARKETS</span>
+                <span>Mid.co // SOFTWARE &amp; FINANCIAL MARKETS</span>
               </div>
               <div className="footer-right">
                 <span>BUILT WITH NEXT.JS · TYPESCRIPT</span>
@@ -195,6 +195,6 @@ export default function Home() {
           onSelectAccent={handleSelectAccent}
         />
       </main>
-    </MonolithMotionProvider>
+    </Mid.coMotionProvider>
   );
 }
