@@ -4316,3 +4316,215 @@ input:focus-visible,
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* ===== MID.CO BRAND REFINEMENT ===== */
+
+.brand-symbol,
+.mobile-brand-mark {
+  width: auto;
+  height: auto;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  font-size: 25px;
+  line-height: 1;
+}
+
+.profile-monogram,
+.identity-avatar {
+  width: auto;
+  height: auto;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.social-card-icon {
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.social-brand-letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  line-height: 1;
+}
+
+/* ===== MID.CO MOBILE HERO REFINEMENT ===== */
+
+@media (max-width: 600px) {
+  .hero-copy-col {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .hero-headline {
+    width: 100%;
+    font-size: clamp(2.35rem, 11.5vw, 3.6rem);
+    letter-spacing: -0.065em;
+    line-height: 0.96;
+    margin-bottom: 24px;
+  }
+
+  .hero-headline > span {
+    white-space: nowrap;
+  }
+
+  .hero-description {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .hero-bottom {
+    gap: 20px;
+  }
+
+  .hero {
+    padding-top: 8px;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero-headline {
+    font-size: 2.15rem;
+    letter-spacing: -0.07em;
+  }
+}
+
+/* MID.CO — Keep M. logo on one line */
+.brand-symbol,
+.mobile-brand-mark {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: baseline !important;
+  justify-content: center;
+  white-space: nowrap !important;
+  width: max-content !important;
+  height: auto !important;
+  gap: 0 !important;
+}
+
+.brand-symbol span,
+.mobile-brand-mark span {
+  display: inline !important;
+  position: static !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: inherit;
+}
+
+/* ===== MID.CO HERO SPACING & TYPOGRAPHY ===== */
+
+.hero-layout {
+  gap: clamp(44px, 5vw, 76px);
+}
+
+.hero-copy-col {
+  min-width: 0;
+}
+
+.hero-headline {
+  line-height: 1.04;
+  row-gap: 0.075em;
+  margin-bottom: 38px;
+}
+
+.hero-headline > span {
+  display: block;
+  padding-bottom: 0.025em;
+}
+
+.hero-bottom {
+  gap: 28px;
+}
+
+.hero-core-stage {
+  min-width: 0;
+  transform-origin: center;
+}
+
+@media (max-width: 760px) {
+  .hero-layout {
+    gap: 42px;
+  }
+
+  .hero-headline {
+    line-height: 1.08;
+    row-gap: 0.10em;
+    margin-bottom: 34px;
+  }
+
+  .hero-bottom {
+    gap: 24px;
+  }
+
+  .hero-core-stage {
+    margin-top: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-headline > span {
+    transform: none !important;
+  }
+}
+
+
+/* MID.CO — Consistent, normal-sized brand marks */
+.brand-symbol,
+.mobile-brand-mark,
+.profile-monogram {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: baseline !important;
+  justify-content: center !important;
+  gap: 0 !important;
+  width: max-content !important;
+  height: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  font-family: var(--font-display) !important;
+  font-size: 24px !important;
+  font-weight: 800 !important;
+  line-height: 1 !important;
+  letter-spacing: -0.06em !important;
+  white-space: nowrap !important;
+}
+
+.brand-symbol span,
+.mobile-brand-mark span,
+.profile-monogram span {
+  display: inline !important;
+  position: static !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: inherit !important;
+  line-height: inherit !important;
+  color: var(--accent) !important;
+  transform: none !important;
+}

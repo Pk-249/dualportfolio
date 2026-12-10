@@ -80,7 +80,7 @@ export function Sidebar({
           M<span>.</span>
         </div>
         <div className="brand-copy">
-          <div className="brand-name">MONOLITH</div>
+          <div className="brand-name">Mid.co</div>
           <div className="brand-caption">DEV // MARKETS OS</div>
         </div>
       </button>
@@ -143,7 +143,7 @@ export function Sidebar({
           </div>
 
           <div className="status-footer">
-            <span>MONOLITH CORE</span>
+            <span>Mid.co CORE</span>
             <span>01 / 01</span>
           </div>
         </div>
@@ -194,7 +194,7 @@ export function Topbar({
         </button>
 
         <div className="breadcrumb">
-          <span className="breadcrumb-root">MONOLITH</span>
+          <span className="breadcrumb-root">Mid.co</span>
           <span className="breadcrumb-slash">/</span>
           <span className="breadcrumb-current">
             {current?.label.toUpperCase()}

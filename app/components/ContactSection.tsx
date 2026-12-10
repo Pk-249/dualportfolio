@@ -13,6 +13,16 @@ function ChannelMark({ id }: { id: string }) {
           <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.418 2.865 8.163 6.839 9.489.5.092.682-.217.682-.483 0-.237-.008-.866-.013-1.7-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.607.069-.607 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.091-.647.35-1.088.636-1.339-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0 1 12 6.844a9.56 9.56 0 0 1 2.504.337c1.909-1.294 2.747-1.025 2.747-1.025.546 1.378.202 2.397.1 2.65.64.7 1.028 1.595 1.028 2.688 0 3.848-2.338 4.695-4.566 4.942.359.31.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482C19.165 20.177 22 16.432 22 12.017 22 6.484 17.522 2 12 2z" />
         </svg>
       );
+    case "fiverr":
+      return <span className="social-brand-letter">fi</span>;
+    case "upwork":
+      return <span className="social-brand-letter">Up</span>;
+    case "behance":
+      return <span className="social-brand-letter">Be</span>;
+    case "dribbble":
+      return <span className="social-brand-letter">Dr</span>;
+    case "linktree":
+      return <span className="social-brand-letter">↗</span>;
     case "email":
       return <Mail size={19} />;
     case "linkedin":

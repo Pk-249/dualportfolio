@@ -24,7 +24,7 @@ export default function AboutSection() {
               <div className="profile-monogram">
                 M<span>.</span>
               </div>
-              <span className="tone-pill tone-lime">MONOLITH</span>
+              <span className="tone-pill tone-lime">Mid.co</span>
             </div>
 
             <div className="profile-label">PERSONAL PROFILE</div>

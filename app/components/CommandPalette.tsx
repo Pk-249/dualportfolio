@@ -207,7 +207,7 @@ export default function CommandPalette({
 
             <div className="command-footer">
               <span>↑↓ NAVIGATE · ↵ SELECT</span>
-              <span>MONOLITH COMMAND</span>
+              <span>Mid.co COMMAND</span>
             </div>
           </motion.div>
         </motion.div>

@@ -47,7 +47,7 @@ function HeroCoreVisual({
         <div className="hero-core-header">
           <span className="hero-core-tag">
             <Cpu size={12} />
-            MONOLITH // CORE MATRIX
+            Mid.co // CORE MATRIX
           </span>
           <span className="hero-core-coords">SYS.01 · MKTS.02</span>
         </div>
@@ -154,7 +154,7 @@ export default function HeroSection({
       <div className="hero-meta">
         <span className="live-tag">
           <span className="status-dot" />
-          MONOLITH INTERFACE // ACTIVE
+          Mid.co INTERFACE // ACTIVE
         </span>
 
         <div className="hero-discipline-pills">
@@ -169,13 +169,39 @@ export default function HeroSection({
         <div className="hero-copy-col">
           <motion.h1
             className="hero-headline"
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.55, ease: MONOLITH_EASE }}
+            initial="hidden"
+            animate="show"
+            variants={{
+              hidden: { opacity: 1 },
+              show: {
+                opacity: 1,
+                transition: { staggerChildren: 0.16, delayChildren: 0.08 }
+              }
+            }}
           >
-            <span className="hero-word-solid">THINK.</span>
-            <span className="hero-word-accent">BUILD.</span>
-            <span className="hero-outline">EXECUTE.</span>
+            <motion.span
+              className="hero-word-solid"
+              variants={{
+                hidden: { opacity: 0, y: 28 },
+                show: { opacity: 1, y: 0, transition: { duration: 0.65, ease: MONOLITH_EASE } }
+              }}
+            >THINK.</motion.span>
+
+            <motion.span
+              className="hero-word-accent"
+              variants={{
+                hidden: { opacity: 0, y: 28 },
+                show: { opacity: 1, y: 0, transition: { duration: 0.65, ease: MONOLITH_EASE } }
+              }}
+            >BUILD.</motion.span>
+
+            <motion.span
+              className="hero-outline"
+              variants={{
+                hidden: { opacity: 0, y: 28 },
+                show: { opacity: 1, y: 0, transition: { duration: 0.65, ease: MONOLITH_EASE } }
+              }}
+            >EXECUTE.</motion.span>
           </motion.h1>
 
           <motion.div

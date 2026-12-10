@@ -107,7 +107,7 @@ export default function CustomizeModal({
                 <span>{currentAccent.value}</span>
               </div>
               <div className="preview-button">
-                <span>MONOLITH INTERFACE ACCENT</span>
+                <span>Mid.co INTERFACE ACCENT</span>
                 <ArrowUpRight size={15} />
               </div>
             </div>

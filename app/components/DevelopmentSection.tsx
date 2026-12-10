@@ -129,7 +129,7 @@ function ProjectPreview({ project }: { project: ProjectItem }) {
         <strong>
           M<span>.</span>
         </strong>
-        <span>MONOLITH // V2</span>
+        <span>Mid.co // V2</span>
       </div>
       <div className="pv-portfolio-main">
         <small>DEV + MARKETS INTERFACE</small>
